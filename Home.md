@@ -1,13 +1,29 @@
 Tere tulemast meie veebilehe wikisse.
 
 ### Lühikirjeldus
-See veebileht on koostatud Multigramm OÜ jaoks. Veebileht peaks tutvustama, millega firma tegeleb ja kuidas on võimalik võtta kontakti omanikuga.
+Seda veebilehte koostatakse Multigramm OÜ jaoks. Loodava veebilehe eesmärk on tutvustada, millega ettevõte tegeleb ja kuidas on võimalik ettevõttega ühendust võtta.
+
+### Ülesanded
+- Laadida bootstrap template veebilehe kujunduse põhjaks - _check_
+- Koosolek kliendiga, koostada ülevaade kliendi vajadustest ja nõuetest veebilehele - _neljapäeval_
+- Eemaldada üleliigsed funktsioonid - _half-done_
+- Lisada sisuelemendid (pildid, info jms) - _pärast koosolekut_
+- Leida serveri asukoht kodulehe majutuseks
+- Lisada ja ühendada kontaktivorm (PHP's ?) - _kontaktivorm olemas, meiliga ühendamata_
+- Teha SEO
+- Taodelda HTTPS sertifikaat - _tuleb võib-olla koos serveri majutusega_
+- Muuta veebileht wordpressi formaati ja lisada juurde kasutajaliides lihtsaks modereerimiseks - _sõltub kliendi soovist_
+- Kontrollida turvaauke
+
 
 ### Tööjaotus
--
+- Peter - _looking smart & awesome_
+- Reimo - _looking awesome & smart_
+- Marcus - _Mirjam Paales niikuinii ei loe seda_
 
 ### Raskused
--
+- Marcus laadis alla vale tarkvara ja sattus segadusse, lõpuks sai ta soovitud tarkvara alla laetud ja tööga alustada
+- Matemaatika tunnikontrolliks pidi jälle õppima ja veebilehe tegemine lükkus edasi
 
 ### Veebilehe koostajad
 * Marcus Jürison
