@@ -14,6 +14,7 @@ Seda veebilehte koostatakse Multigramm OÜ jaoks. Loodava veebilehe eesmärk on 
 - Taodelda HTTPS sertifikaat - _tuleb võib-olla koos serveri majutusega_
 - Muuta veebileht wordpressi formaati ja lisada juurde kasutajaliides lihtsaks modereerimiseks - _sõltub kliendi soovist_
 - Kontrollida turvaauke
+- Esitada arve ja teha Cash in
 
 
 ### Tööjaotus
