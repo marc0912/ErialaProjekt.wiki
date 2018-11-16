@@ -8,7 +8,7 @@ Seda veebilehte koostatakse Multigramm OÜ jaoks. Loodava veebilehe eesmärk on 
 - Koosolek kliendiga, koostada ülevaade kliendi vajadustest ja nõuetest veebilehele - _toimub 20.11_
 - Eemaldada üleliigsed funktsioonid - _half-done_
 - Lisada sisuelemendid (pildid, info jms) - _pärast koosolekut_
-- Lisada eraldi leht viitega pealehelt masinate rendi jaoks
+- Lisada eraldi leht masinate rendijaoks?
 - Leida serveri asukoht kodulehe majutuseks
 - Lisada ja ühendada kontaktivorm (PHP's ?) - _kontaktivorm olemas, meiliga ühendamata_
 - Teha SEO
