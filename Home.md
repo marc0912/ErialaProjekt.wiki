@@ -21,7 +21,7 @@ Seda veebilehte koostatakse Multigramm OÜ jaoks. Loodava veebilehe eesmärk on 
 
 ### Tööjaotus
 - Peter - _looking smart & awesome_
-- Reimo - _looking awesome & smart_
+- Reimo - template'i üleslaadmine, javascript "copyright 2018", mõned tagide muudatused ja kustutamised.
 - Marcus - _Mirjam Paales niikuinii ei loe seda_
 
 ### Raskused
