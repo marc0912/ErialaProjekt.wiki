@@ -5,15 +5,15 @@ Seda veebilehte koostatakse Multigramm OÜ jaoks. Loodava veebilehe eesmärk on 
 
 ### Ülesanded
 - Laadida bootstrap template veebilehe kujunduse põhjaks - _check_
-- Koosolek kliendiga, koostada ülevaade kliendi vajadustest ja nõuetest veebilehele - _toimub 20.11_
+- Koosolek kliendiga, koostada ülevaade kliendi vajadustest ja nõuetest veebilehele - _check_
 - Eemaldada üleliigsed funktsioonid - _half-done_
-- Lisada sisuelemendid (pildid, info jms) - _pärast koosolekut_
+- Lisada sisuelemendid (pildid, info jms) - _ootame kliendi järel_
 - Lisada eraldi leht masinate rendijaoks?
 - Leida serveri asukoht kodulehe majutuseks
 - Lisada ja ühendada kontaktivorm (PHP's ?) - _kontaktivorm olemas, meiliga ühendamata_
 - Teha SEO
 - Taodelda HTTPS sertifikaat - _tuleb võib-olla koos serveri majutusega_
-- Muuta veebileht wordpressi formaati ja lisada juurde kasutajaliides lihtsaks modereerimiseks - _sõltub kliendi soovist_
+- Muuta veebileht wordpressi formaati ja lisada juurde kasutajaliides lihtsaks modereerimiseks - _ei ole vaja_
 - Veebilehe testimine (Edge, IE11, Firefox, Chrome, iOS, Android) - _võib proovida https://www.powermapper.com/products/sortsite/checks/browser-compatibility/_
 - Kontrollida turvaauke
 - Esitada arve ja teha Cash in
