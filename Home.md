@@ -20,9 +20,9 @@ Seda veebilehte koostatakse Multigramm OÜ jaoks. Loodava veebilehe eesmärk on 
 
 
 ### Tööjaotus
-- Peter - _looking smart & awesome_
+- Peter - eemaldas üleliigsed failid,  bootstrap veebist tööle ja fiximine, clients section, maili saatmine.
 - Reimo - template'i üleslaadmine, javascript "copyright 2018", mõned tagide muudatused ja kustutamised.
-- Marcus - _Mirjam Paales niikuinii ei loe seda_
+- Marcus - sisu muudatused, üldine projektijuhi roll (kliendiga suhtlemine jne)
 
 ### Raskused
 - Marcus laadis alla vale tarkvara ja sattus segadusse, lõpuks sai ta soovitud tarkvara alla laetud ja tööga alustada
